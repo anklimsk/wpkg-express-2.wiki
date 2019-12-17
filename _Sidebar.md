@@ -1,4 +1,5 @@
 - [About WPKG Express 2](.);
+- [Installation WPKG Express 2](Installation-WPKG-Express-2);
 - Deployment WPKG:
   * [Preparing of WPKG Express 2](Preparing-of-WPKG-Express-2);
   * [Preparing the WPKG script](Preparing-the-WPKG-script);
