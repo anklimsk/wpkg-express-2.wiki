@@ -1,4 +1,4 @@
-## Installation
+## Installation WPKG Express 2
 
 1. Install WPKG Express 2 using composer:
   `composer create-project anklimsk/wpkg-express-2 /path/to/wpkg`.
