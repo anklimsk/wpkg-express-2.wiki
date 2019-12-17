@@ -3,10 +3,10 @@
 ## Using features of frontend to WPKG
 
 - Deployment WPKG:
-  1. [Preparing of WPKG Express 2](Preparing-of-WPKG-Express-2);
-  2. [Preparing the WPKG script](wpkg-script.md);
-  3. [Preparing the WPKG-GP](wpkg-gp.md);
-  4. [Preparing the WPKG-GP Client](wpkg-gp-client.md);
-  5. [Preparing to create a WPKG report](wpkg-report.md);
-- [Using Windows Post-Install Wizard](wpi.md)
-- [Update frontend to WPKG](update.md)
+  * [Preparing of WPKG Express 2](Preparing-of-WPKG-Express-2);
+  * [Preparing the WPKG script](Preparing-the-WPKG-script);
+  * [Preparing the WPKG-GP](Preparing-the-WPKG-GP);
+  * [Preparing the WPKG-GP Client](Preparing-the-WPKG-GP-Client);
+  * [Preparing to create a WPKG report](Preparing-to-create-a-WPKG-report).
+- [Using Windows Post-Install Wizard](Using-Windows-Post-Install-Wizard);
+- [Update frontend to WPKG](Update-frontend-to-WPKG).
