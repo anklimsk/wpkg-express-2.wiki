@@ -1,0 +1,8 @@
+- Deployment WPKG:
+  * [Preparing of WPKG Express 2](Preparing-of-WPKG-Express-2);
+  * [Preparing the WPKG script](Preparing-the-WPKG-script);
+  * [Preparing the WPKG-GP](Preparing-the-WPKG-GP);
+  * [Preparing the WPKG-GP Client](Preparing-the-WPKG-GP-Client);
+  * [Preparing to create a WPKG report](Preparing-to-create-a-WPKG-report).
+- [Using Windows Post-Install Wizard](Using-Windows-Post-Install-Wizard);
+- [Update frontend to WPKG](Update-frontend-to-WPKG).
