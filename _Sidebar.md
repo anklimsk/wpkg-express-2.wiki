@@ -7,4 +7,5 @@
   * [Preparing the WPKG-GP Client](Preparing-the-WPKG-GP-Client);
   * [Preparing to create a WPKG report](Preparing-to-create-a-WPKG-report).
 - [Using Windows Post-Install Wizard](Using-Windows-Post-Install-Wizard);
-- [Update WPKG Express 2](Update-frontend-to-WPKG).
+- [Update WPKG Express 2](Update-frontend-to-WPKG);
+- [Enabling debug mode](Enabling-debug-mode).
