@@ -1,6 +1,6 @@
 # WPKG Express 2
 
-A web-based frontend to [WPKG](https://wpkg.org)
+A web-based frontend to [WPKG](https://wpkg.org) ([presentation](https://anklimsk.github.io/wpkg-express-2/presentation/))
 
 WPKG Express 2 based on [wpkgExpress](https://code.google.com/archive/p/wpkgexpress)
 by Brian White &copy;2009.
