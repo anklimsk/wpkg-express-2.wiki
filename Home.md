@@ -1,11 +1,17 @@
 # WPKG Express 2
 
-A web-based frontend to [WPKG](https://wpkg.org) ([presentation](https://anklimsk.github.io/wpkg-express-2/presentation/))
+A web-based frontend to [WPKG](https://wpkg.org)
 
 WPKG Express 2 based on [wpkgExpress](https://code.google.com/archive/p/wpkgexpress)
 by Brian White &copy;2009.
 
 [WPKG](https://wpkg.org/WPKG_overview) is an automated software deployment, upgrade and removal program for Windows.
+
+## WPKG Express 2 UI
+
+![WPKG Express 2 UI](https://anklimsk.github.io/wpkg-express-2/img/slideshow.gif)
+
+See the project [presentation](https://anklimsk.github.io/wpkg-express-2/presentation/).
 
 ## This frontend to WPKG provides next features:
 
@@ -41,9 +47,19 @@ by Brian White &copy;2009.
 ## Requirements
 
 - Apache module `mod_rewrite`;
-- PHP 5.4.0 or greater;
-- [GraphViz](https://www.graphviz.org);
-- smbclient.
+- PHP 5.4 or greater (up to 7.4);
+- PHP Extensions: `pdo`, `ldap`, `bz2`, `xml` amd `openssl`;
+- Ldap server (`Active Directory`,`Samba` or `OpenLDAP`) to authenticate
+  (only `Active Directory`) and get a list of computers to create `Profiles` and `Hosts` from template;
+- Database server (`MySQL`, `Postgres`).
+
+### Not necessary
+
+- [Composer](https://getcomposer.org/download/) to install the application;
+- [GraphViz](https://www.graphviz.org) to create dependency graph of `Packages`, `Profiles`
+  and `Hosts`;
+- [smbclient](https://www.samba.org/samba/docs/current/man-html/smbclient.1.html) to access
+  log files and databases of client computers.
 
 ## Installation
 
