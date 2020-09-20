@@ -48,7 +48,7 @@ See the project [presentation](https://anklimsk.github.io/wpkg-express-2/present
 
 - Apache module `mod_rewrite`;
 - PHP 5.4 or greater (up to 7.4);
-- PHP Extensions: `pdo`, `ldap`, `bz2`, `xml` amd `openssl`;
+- PHP Extensions: `pdo`, `ldap`, `bz2`, `xml` and `openssl`;
 - Ldap server (`Active Directory`,`Samba` or `OpenLDAP`) to authenticate
   (only `Active Directory`) and get a list of computers to create `Profiles` and `Hosts` from template;
 - Database server (`MySQL`, `Postgres`).
