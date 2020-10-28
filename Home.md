@@ -34,6 +34,8 @@ See the project [presentation](https://anklimsk.github.io/wpkg-express-2/present
 - Creates copy of a package, profile and host;
 - Preview XML configuration files for WPKG with validating XML schema;
 - Download and upload XML configuration files for WPKG with validating XML schema;
+- Creates and edit XML configuration for WPKG using an editor with validating XML schema and
+  autocompletion based on XML schema;
 - Creates an XML configuration for WPKG using an editor with validating XML schema;
 - Build a relationship graph for package, profile, and host;
 - Build a relationship graph for host by name;
@@ -47,11 +49,12 @@ See the project [presentation](https://anklimsk.github.io/wpkg-express-2/present
 ## Requirements
 
 - Apache module `mod_rewrite`;
-- PHP 5.4 or greater (up to 7.4);
+- PHP `5.4` or greater (up to `7.4`);
 - PHP Extensions: `pdo`, `ldap`, `bz2`, `xml` and `openssl`;
-- Ldap server (`Active Directory`,`Samba` or `OpenLDAP`) to authenticate
-  (only `Active Directory`) and get a list of computers to create `Profiles` and `Hosts` from template;
-- Database server (`MySQL`, `Postgres`).
+- Ldap server (`Active Directory`, `Samba` or `OpenLDAP`) to authenticate
+  (only `Active Directory`) and get a list of computers to create `Profiles` and `Hosts`
+  based on a template;
+- Database server (`MySQL` or `Postgres`).
 
 ### Not necessary
 
@@ -59,7 +62,8 @@ See the project [presentation](https://anklimsk.github.io/wpkg-express-2/present
 - [GraphViz](https://www.graphviz.org) to create dependency graph of `Packages`, `Profiles`
   and `Hosts`;
 - [smbclient](https://www.samba.org/samba/docs/current/man-html/smbclient.1.html) to access
-  log files and databases of client computers.
+  log files and databases of client computers;
+- SMTP Server to send mail notifications to the administrator.
 
 ## Installation
 
